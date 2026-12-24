@@ -10,29 +10,9 @@ Personal portfolio website showcasing my work as a Software Developer based in Z
 
 A software developer with 2+ years of experience building full-stack web and mobile applications. Currently working at **Vintazk / Nexzys Intelligence**. BS in Computer Science from Western Mindanao State University.
 
-## Tech Stack
-
-| Category | Technologies |
-|----------|-------------|
-| Frontend | React, JavaScript, HTML/CSS, Bootstrap |
-| Backend | Node.js, Laravel, PHP, Express |
-| Mobile | Flutter, React Native, Dart |
-| Database | MySQL, Supabase, SQLite |
-| ML/Data | Python, Scikit-learn, Pandas |
-| Tools | VS Code, Android Studio, Git, Figma, XAMPP |
-
-## Featured Projects
-
-- **ZamGo** — Local business discovery app with QR deals & barter trade (React Native, Supabase)
-- **WeCare** — Elderly care platform with scheduling & auth (PHP, MySQL)
-- **TripWise** — Shipping line booking platform (Laravel, MySQL)
-- **Tulong** — Freelance services marketplace (Python, Flask)
-- **Used Car Prediction** — ML price estimation model (Python, Scikit-learn)
-- **AniZone** — Anime voting & ranking site (Laravel, REST API)
-
 ## Design
 
-Inspired by [Zenless Zone Zero](https://zenless.hoyoverse.com) — bold typography, angular layouts, dark accent panels with diagonal cuts, and section-specific scroll animations.
+Inspired by [Zenless Zone Zero](https://zenless.hoyoverse.com) — bold typography, layered panels, and section-specific scroll animations, with original sticker-style art.
 
 ## Contact
 

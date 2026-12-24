@@ -63,10 +63,51 @@ document.addEventListener("DOMContentLoaded", function () {
   }, 3000);
 });
 
+// Hero monitor types code snippets; hero art leans toward the pointer
+document.addEventListener("DOMContentLoaded", function () {
+  var out = document.getElementById("codeOut");
+  var file = document.getElementById("codeFile");
+  var rig = document.querySelector(".art-rig");
+  if (!out || !file || !rig) return;
+
+  // <b> = keyword, <i> = string/comment (styled in .screen pre)
+  var snippets = [
+    ["dev.js", '<b>const</b> dev = {\n  name: <i>"Khasmir"</i>,\n  stack: [<i>"React"</i>, <i>"Laravel"</i>],\n  ships: <b>true</b>\n};'],
+    ["api.php", "<b>Route</b>::get(<i>'/projects'</i>,\n  <b>fn</b> () => Project::latest()\n    ->with(<i>'stack'</i>)\n    ->get()\n);"],
+    ["app.dart", "<b>Widget</b> build(context) {\n  <b>return</b> Scaffold(\n    body: ProjectList(),\n  );\n}"],
+    ["model.py", "model = train(cars, prices)\nprice = model.predict(my_car)\n<b>print</b>(price)\n<i># used car price, predicted</i>"]
+  ];
+
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    out.innerHTML = snippets[0][1];
+    return;
+  }
+
+  var s = 0, i = 0;
+  (function tick() {
+    var code = snippets[s][1];
+    if (i === 0) file.textContent = snippets[s][0];
+    i = code[i] === "<" ? code.indexOf(">", i) + 1 : i + 1; // tags land whole, text one char at a time
+    out.innerHTML = code.slice(0, i);
+    if (i < code.length) return setTimeout(tick, 35);
+    i = 0;
+    s = (s + 1) % snippets.length;
+    setTimeout(tick, 2400);
+  })();
+
+  document.getElementById("home").addEventListener("pointermove", function (e) {
+    rig.style.setProperty("--ry", (e.clientX / window.innerWidth - 0.5) * 16 + "deg");
+    rig.style.setProperty("--rx", (0.5 - e.clientY / window.innerHeight) * 12 + "deg");
+  });
+});
+
 // Navbar scroll effect + back to top
 window.addEventListener("scroll", function () {
   var navbar = document.getElementById("mainNav");
   var backToTop = document.getElementById("backToTop");
+
+  // scroll progress bar on the nav island (0..1)
+  navbar.style.setProperty("--p", window.scrollY / (document.documentElement.scrollHeight - window.innerHeight));
 
   if (window.scrollY > 50) {
     navbar.classList.add("scrolled");
@@ -83,8 +124,10 @@ window.addEventListener("scroll", function () {
   }
 });
 
-// Dynamic footer year
+// Dynamic footer year + skill tape (content doubled so the -50% loop is seamless)
 document.addEventListener("DOMContentLoaded", function () {
+  var tape = document.querySelector(".tape-track");
+  if (tape) tape.innerHTML += tape.innerHTML;
   var el = document.getElementById("footerYear");
   if (el) el.textContent = new Date().getFullYear();
 });

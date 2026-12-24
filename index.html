@@ -22,7 +22,7 @@
   <link rel="icon" type="image/x-icon" href="images/icon.png">
 
   <!-- Web Fonts -->
-  <link rel='stylesheet' href='https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap' type='text/css'>
+  <link rel='stylesheet' href='https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600;700&display=swap' type='text/css'>
 
   <!-- Stylesheet -->
   <link rel="stylesheet" type="text/css" href="vendor/bootstrap/css/bootstrap.min.css" />
@@ -50,13 +50,11 @@
     <!-- Hero section -->
     <section id="home">
       <div class="hero-wrap">
-        <div class="hero-mask"></div>
-        <div class="hero-bg hero-gradient"></div>
         <div class="hero-content d-flex flex-column fullscreen">
           <div class="container my-auto">
-            <div class="row justify-content-center">
-              <div class="col-lg-10 text-center hero-text">
-                <p class="hero-greeting reveal">Hello, I'm</p>
+            <div class="row align-items-center">
+              <div class="col-lg-6 hero-text">
+                <p class="hero-greeting reveal">&gt; Hello, I'm</p>
                 <h1 class="hero-name reveal">AL-Khasmir M. Basaluddin</h1>
                 <h2 class="hero-title reveal">Software Developer</h2>
                 <div class="hero-title-wrapper reveal">
@@ -68,18 +66,59 @@
                   <a href="#about" class="btn hero-btn-primary">About Me</a>
                   <a href="#contact" class="btn hero-btn-outline">Get In Touch</a>
                 </div>
-                <div class="hero-social mt-5 reveal">
-                  <a href="https://www.facebook.com/KHZoldyck/" target="_blank" class="hero-social-link"><i class="fab fa-facebook-f"></i></a>
-                  <a href="https://www.instagram.com/xkhasy" target="_blank" class="hero-social-link"><i class="fab fa-instagram"></i></a>
-                  <a href="https://www.linkedin.com/in/al-khasmir-basaluddin-59512730b/" target="_blank" class="hero-social-link"><i class="fab fa-linkedin-in"></i></a>
-                  <a href="https://github.com/khasmirmb" target="_blank" class="hero-social-link"><i class="fab fa-github"></i></a>
+                <div class="hero-social mt-4 reveal">
+                  <a href="https://www.facebook.com/KHZoldyck/" target="_blank" class="hero-social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                  <a href="https://www.instagram.com/xkhasy" target="_blank" class="hero-social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                  <a href="https://www.linkedin.com/in/al-khasmir-basaluddin-59512730b/" target="_blank" class="hero-social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                  <a href="https://github.com/khasmirmb" target="_blank" class="hero-social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <!-- Hero art: decorative, original SVG stickers -->
+                <div class="hero-art" aria-hidden="true">
+                  <div class="art-rig">
+                    <div class="art-panel"></div>
+                    <svg class="stk art-monitor" viewBox="0 0 420 350" style="stroke-width:8">
+                      <path class="k" d="M176 262h68l14 56h-96z"/>
+                      <rect class="k" x="112" y="312" width="196" height="26" rx="13"/>
+                      <rect x="16" y="14" width="388" height="252" rx="30"/>
+                      <!-- theme.js types code into #codeOut -->
+                      <foreignObject x="40" y="38" width="340" height="182">
+                        <div class="screen">
+                          <div class="screen-bar"><i></i><i></i><i></i><span id="codeFile">dev.js</span></div>
+                          <pre id="codeOut"></pre>
+                        </div>
+                      </foreignObject>
+                      <text x="92" y="253">KHAS-OS</text>
+                      <circle class="l" cx="366" cy="243" r="8"/>
+                    </svg>
+                    <svg class="stk art-phone" viewBox="0 0 90 160">
+                      <rect x="4" y="4" width="82" height="152" rx="16"/>
+                      <rect class="k" x="14" y="20" width="62" height="116" rx="6"/>
+                      <rect class="l d" x="20" y="28" width="50" height="26" rx="5"/>
+                      <rect class="d" x="20" y="60" width="22" height="22" rx="5"/><rect class="d" x="48" y="60" width="22" height="22" rx="5"/>
+                      <rect class="g d" x="20" y="90" width="50" height="8" rx="4"/><rect class="g d" x="20" y="104" width="34" height="8" rx="4"/>
+                      <circle class="k d" cx="45" cy="146" r="4"/>
+                    </svg>
+                    <svg class="stk art-db" viewBox="0 0 124 140">
+                      <path d="M14 34v76c0 13 21 22 48 22s48-9 48-22V34z"/>
+                      <path class="n" d="M14 60c0 13 21 22 48 22s48-9 48-22M14 86c0 13 21 22 48 22s48-9 48-22"/>
+                      <ellipse class="l" cx="62" cy="34" rx="48" ry="22"/>
+                    </svg>
+                    <span class="art-tag" style="left:0; top:3%">React</span>
+                    <span class="art-tag alt" style="right:0; top:8%; animation-delay:-2s">Laravel</span>
+                    <span class="art-tag alt" style="left:32%; bottom:0; animation-delay:-3.5s">Flutter</span>
+                  </div>
                 </div>
               </div>
             </div>
           </div>
           <div class="container py-4 text-center">
-            <a href="#about" class="scroll-down-arrow"><i class="fas fa-chevron-down"></i></a>
+            <a href="#about" class="scroll-down-arrow" aria-label="Scroll to About"><i class="fas fa-chevron-down"></i></a>
           </div>
+        </div>
+        <div class="tape" aria-hidden="true">
+          <div class="tape-track"><span>React</span><span>Laravel</span><span>Flutter</span><span>Node.js</span><span>React Native</span><span>Python</span><span>MySQL</span><span>Supabase</span><span>Next.js</span><span>PHP</span><span>JavaScript</span><span>Machine Learning</span><span>REST API</span><span>Tailwind CSS</span></div>
         </div>
       </div>
     </section>
@@ -87,7 +126,7 @@
   <!-- Navbar -->
   <nav class="navbar navbar-expand-lg" id="mainNav">
     <div class="container">
-      <a class="navbar-brand" href="#home"><img src="images/icon.png" alt="K" class="brand-icon"></a>
+      <a class="navbar-brand" href="#home"><img src="images/icon.png" alt="Home" class="brand-icon"></a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
         <span class="toggler-bar"></span>
         <span class="toggler-bar"></span>
@@ -101,7 +140,7 @@
           <li class="nav-item"><a class="nav-link" href="#resume">Resume</a></li>
           <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
           <li class="nav-item"><a class="nav-link nav-cta" href="#contact">Contact</a></li>
-          <li class="nav-item ms-3"><button class="music-toggle" id="musicToggle" title="Toggle Music"><i class="fas fa-music"></i></button></li>
+          <li class="nav-item ms-3"><button class="music-toggle" id="musicToggle" title="Toggle music" aria-label="Toggle music"><span></span><span></span><span></span></button></li>
         </ul>
       </div>
     </div>
@@ -110,9 +149,20 @@
   <!-- About Me section -->
   <section id="about" class="section" data-section-num="01">
     <div class="container">
-      <div class="text-center">
-        <span class="title-badge">About Me</span>
-        <h2 class="section-heading about-heading">Know More About Me</h2>
+      <div class="sec-head reveal-left">
+        <div>
+          <span class="title-badge">01 / About me</span>
+          <h2 class="section-heading">Know more about me</h2>
+        </div>
+        <!-- sticker: ID badge -->
+        <svg class="stk" viewBox="0 0 160 140" aria-hidden="true">
+          <rect x="14" y="24" width="132" height="100" rx="14"/>
+          <rect class="k" x="62" y="12" width="36" height="22" rx="8"/>
+          <rect class="l" x="28" y="48" width="44" height="52" rx="8"/>
+          <circle class="k d" cx="50" cy="68" r="9"/>
+          <path class="k d" d="M34 100a16 16 0 0 1 32 0z"/>
+          <path class="n" d="M88 58h42M88 76h42M88 94h24"/>
+        </svg>
       </div>
       <div class="row justify-content-center align-items-start g-5">
         <div class="col-lg-7 reveal-left">
@@ -248,11 +298,21 @@
   </section>
 
   <!-- Services section -->
-  <section id="services" class="section bg-light" data-section-num="02">
+  <section id="services" class="section sec-dark" data-section-num="02">
     <div class="container">
-      <div class="services-header text-center">
-        <span class="title-badge">What I Do</span>
-        <h2 class="section-heading">Services & Expertise</h2>
+      <div class="sec-head reveal-left">
+        <div>
+          <span class="title-badge">02 / What I do</span>
+          <h2 class="section-heading">Services &amp; expertise</h2>
+        </div>
+        <!-- sticker: code window + cursor -->
+        <svg class="stk" viewBox="0 0 160 140" aria-hidden="true">
+          <rect x="10" y="16" width="140" height="108" rx="14"/>
+          <path class="k" d="M10 46V30a14 14 0 0 1 14-14h112a14 14 0 0 1 14 14v16z"/>
+          <circle class="l d" cx="30" cy="31" r="5"/><circle class="d" cx="46" cy="31" r="5"/>
+          <path class="n" d="M58 66L42 84l16 18M90 66l16 18-16 18M82 60L66 108"/>
+          <path class="l" d="M118 88v40l10-9 7 15 8-4-7-14 13-1z"/>
+        </svg>
       </div>
       <div class="row g-4">
         <div class="col-lg-6 reveal-flip">
@@ -344,11 +404,21 @@
   </section>
 
   <!-- Resume section -->
-  <section id="resume" class="section" data-section-num="03">
+  <section id="resume" class="section sec-lime" data-section-num="03">
     <div class="container">
-      <div class="resume-header text-center">
-        <span class="title-badge">Resume</span>
-        <h2 class="section-heading">My Resume</h2>
+      <div class="sec-head reveal-left">
+        <div>
+          <span class="title-badge">03 / Resume</span>
+          <h2 class="section-heading">My resume</h2>
+        </div>
+        <!-- sticker: CV page with an approved seal -->
+        <svg class="stk" viewBox="0 0 160 140" aria-hidden="true">
+          <path d="M36 8h58l30 30v94H36z"/>
+          <path class="k" d="M94 8v30h30z"/>
+          <path class="n" d="M52 58h56M52 76h56M52 94h28"/>
+          <circle class="k" cx="114" cy="108" r="20"/>
+          <path class="n" d="M104 108l8 8 13-15" stroke="#d4f700"/>
+        </svg>
       </div>
       <h4 class="rsm-section-label reveal-zoom"><i class="fas fa-graduation-cap"></i> Education</h4>
       <div class="rsm-cards rsm-cards-2 reveal-zoom">
@@ -419,18 +489,32 @@
   </section>
 
   <!-- Projects section -->
-  <section id="projects" class="section bg-light" data-section-num="04">
+  <section id="projects" class="section" data-section-num="04">
     <div class="container">
-      <div class="projects-header text-center mb-5">
-        <span class="title-badge">Portfolio</span>
-        <h2 class="section-heading">My Recent Works</h2>
+      <div class="sec-head reveal-left">
+        <div>
+          <span class="title-badge">04 / Portfolio</span>
+          <h2 class="section-heading">My recent works</h2>
+        </div>
+        <!-- sticker: project folder -->
+        <svg class="stk" viewBox="0 0 160 140" aria-hidden="true">
+          <path class="k" d="M12 34a10 10 0 0 1 10-10h38l14 16h64a10 10 0 0 1 10 10v64H12z"/>
+          <rect x="30" y="36" width="100" height="60" rx="6"/>
+          <path class="n" d="M44 52h62"/>
+          <path class="l" d="M12 66h136v48a10 10 0 0 1-10 10H22a10 10 0 0 1-10-10z"/>
+          <text x="80" y="106">WORKS</text>
+        </svg>
       </div>
       <div class="row g-4">
 
         <div class="col-lg-4 col-md-6 reveal-blur">
           <div class="proj-card">
             <div class="proj-card-top">
-              <div class="proj-icon"><i class="fas fa-heartbeat"></i></div>
+              <!-- sticker: heart + pulse -->
+              <svg class="stk" viewBox="0 0 120 100" aria-hidden="true">
+                <path class="l" d="M60 92C20 62 10 42 10 32a25 25 0 0 1 50-8a25 25 0 0 1 50 8c0 10-10 30-50 60z"/>
+                <path class="n" d="M24 50h20l8-16 12 30 8-14h24"/>
+              </svg>
               <span class="proj-type">Web App</span>
             </div>
             <h4 class="proj-name">WeCare Nursing Home</h4>
@@ -447,7 +531,13 @@
         <div class="col-lg-4 col-md-6 reveal-blur">
           <div class="proj-card">
             <div class="proj-card-top">
-              <div class="proj-icon"><i class="fas fa-car"></i></div>
+              <!-- sticker: car -->
+              <svg class="stk" viewBox="0 0 120 100" aria-hidden="true">
+                <path class="l" d="M8 76V60l14-6 14-26h44l18 26 14 6v16z"/>
+                <path class="k d" d="M41 37h15v15H33zM64 37h13l10 15H64z"/>
+                <circle cx="34" cy="78" r="12"/><circle cx="88" cy="78" r="12"/>
+                <circle class="k d" cx="34" cy="78" r="4"/><circle class="k d" cx="88" cy="78" r="4"/>
+              </svg>
               <span class="proj-type">Machine Learning</span>
             </div>
             <h4 class="proj-name">Used Car Prediction</h4>
@@ -464,8 +554,13 @@
         <div class="col-lg-4 col-md-6 reveal-blur">
           <div class="proj-card proj-card-active">
             <div class="proj-card-top">
-              <div class="proj-icon"><i class="fas fa-store"></i></div>
-              <div class="d-flex align-items-center gap-2">
+              <!-- sticker: map pin on a folded map -->
+              <svg class="stk" viewBox="0 0 120 108" aria-hidden="true">
+                <path d="M8 80l26-10 26 10 26-10 26 10v22l-26-10-26 10-26-10-26 10z"/>
+                <path class="l" d="M60 94C36 64 28 52 28 38a32 32 0 0 1 64 0c0 14-8 26-32 56z"/>
+                <circle cx="60" cy="38" r="12"/>
+              </svg>
+              <div>
                 <span class="proj-status">In Development</span>
                 <span class="proj-type">Cross-Platform</span>
               </div>
@@ -484,7 +579,13 @@
         <div class="col-lg-4 col-md-6 reveal-blur">
           <div class="proj-card">
             <div class="proj-card-top">
-              <div class="proj-icon"><i class="fas fa-handshake"></i></div>
+              <!-- sticker: briefcase -->
+              <svg class="stk" viewBox="0 0 120 100" aria-hidden="true">
+                <path class="n" d="M44 30V20a6 6 0 0 1 6-6h20a6 6 0 0 1 6 6v10"/>
+                <rect x="10" y="30" width="100" height="64" rx="10"/>
+                <path class="l" d="M10 58V40a10 10 0 0 1 10-10h80a10 10 0 0 1 10 10v18z"/>
+                <rect class="k" x="50" y="48" width="20" height="18" rx="4"/>
+              </svg>
               <span class="proj-type">Mobile App</span>
             </div>
             <h4 class="proj-name">Tulong</h4>
@@ -498,7 +599,14 @@
         <div class="col-lg-4 col-md-6 reveal-blur">
           <div class="proj-card">
             <div class="proj-card-top">
-              <div class="proj-icon"><i class="fas fa-ship"></i></div>
+              <!-- sticker: ship -->
+              <svg class="stk" viewBox="0 0 120 104" aria-hidden="true">
+                <rect class="k" x="52" y="14" width="16" height="26" rx="2"/>
+                <path d="M30 60V38h60v22z"/>
+                <circle class="k d" cx="46" cy="49" r="4"/><circle class="k d" cx="60" cy="49" r="4"/><circle class="k d" cx="74" cy="49" r="4"/>
+                <path class="l" d="M10 58h100l-14 28H24z"/>
+                <path class="n" d="M6 98q9-8 18 0t18 0 18 0 18 0 18 0 18 0" stroke="#fff"/>
+              </svg>
               <span class="proj-type">Web App</span>
             </div>
             <h4 class="proj-name">TripWise</h4>
@@ -515,7 +623,13 @@
         <div class="col-lg-4 col-md-6 reveal-blur">
           <div class="proj-card">
             <div class="proj-card-top">
-              <div class="proj-icon"><i class="fas fa-poll"></i></div>
+              <!-- sticker: trophy -->
+              <svg class="stk" viewBox="0 0 120 96" aria-hidden="true">
+                <path class="n" d="M34 22H16c0 20 8 30 22 32M86 22h18c0 20-8 30-22 32"/>
+                <path class="l" d="M32 12h56v26a28 28 0 0 1-56 0z"/>
+                <path class="k" d="M52 66h16v12h14v12H38V78h14z"/>
+                <path class="k d" d="M60 24L62.900 32 71.400 32.300 64.800 37.500 67.100 45.700 60 41 52.900 45.700 55.200 37.500 48.600 32.300 57.100 32z"/>
+              </svg>
               <span class="proj-type">Web App</span>
             </div>
             <h4 class="proj-name">AniZone</h4>
@@ -534,12 +648,24 @@
   </section>
 
   <!-- Contact section -->
-  <section id="contact" class="section" data-section-num="05">
+  <section id="contact" class="section sec-dark" data-section-num="05">
     <div class="container">
+      <div class="sec-head reveal-left">
+        <div>
+          <span class="title-badge">05 / Contact</span>
+          <h2 class="section-heading">Get in touch</h2>
+        </div>
+        <!-- sticker: paper plane -->
+        <svg class="stk" viewBox="0 0 160 140" aria-hidden="true">
+          <path d="M148 14L12 66l58 20z"/>
+          <path class="l" d="M148 14L70 86l40 42z"/>
+          <path class="k" d="M70 86l4 34 16-13z"/>
+          <path class="n" d="M18 104l22-10M34 128l24-12" stroke="#fff"/>
+        </svg>
+      </div>
       <div class="contact-split reveal-right">
-        <!-- Left: Dark info panel -->
+        <!-- Left: lime info panel -->
         <div class="contact-dark-panel">
-          <span class="contact-dark-label">Contact</span>
           <h2 class="contact-dark-heading">Let's Build<br>Something<br><span>Together.</span></h2>
           <p class="contact-dark-subtitle">Have a project in mind or want to collaborate? Reach out through any of these channels — I'd love to hear from you.</p>
           <div class="contact-dark-socials">
@@ -582,7 +708,7 @@
               <span class="contact-card-value">Zamboanga City, Philippines</span>
             </div>
           </div>
-          <a href="mailto:khasmirmb@gmail.com" class="btn hire-me-btn w-100 mt-3 justify-content-center">
+          <a href="mailto:khasmirmb@gmail.com" class="btn hire-me-btn">
             <span>Email Me Directly</span>
             <i class="fas fa-arrow-right ms-2"></i>
           </a>
@@ -594,14 +720,14 @@
   <!-- Side Section Navigator -->
   <div class="side-nav" id="sideNav">
     <span class="side-nav-adjacent" id="sideNavPrev">00</span>
-    <button class="side-nav-arrow" id="sideNavUp"><i class="fas fa-chevron-up"></i></button>
+    <button class="side-nav-arrow" id="sideNavUp" aria-label="Previous section"><i class="fas fa-chevron-up"></i></button>
     <span class="side-nav-num" id="sideNavNum">01</span>
-    <button class="side-nav-arrow" id="sideNavDown"><i class="fas fa-chevron-down"></i></button>
+    <button class="side-nav-arrow" id="sideNavDown" aria-label="Next section"><i class="fas fa-chevron-down"></i></button>
     <span class="side-nav-adjacent" id="sideNavNext">02</span>
   </div>
 
   <!-- Back to Top -->
-  <a href="#home" class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></a>
+  <a href="#home" class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i>TOP</a>
 
   <!-- Footer -->
   <footer class="site-footer">
