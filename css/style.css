@@ -141,7 +141,7 @@ body {
   background: var(--lime);
 }
 .navbar-brand { padding: 0; }
-.brand-icon { height: 34px; width: auto; transition: transform 0.3s; }
+.brand-icon { display: block; height: 26px; width: auto; transition: transform 0.3s; }
 .brand-icon:hover { transform: rotate(90deg); }
 .navbar-nav { align-items: center; gap: 4px; }
 
@@ -181,19 +181,6 @@ body {
 .music-toggle.active span:nth-child(3) { animation-delay: -0.6s; }
 @keyframes eq { to { height: 16px; } }
 
-/* Desktop: the logo hangs below the bar in a slanted black tab */
-@media (min-width: 992px) {
-  .navbar-brand {
-    align-self: flex-start;
-    margin: -8px 0 -46px;
-    padding: 14px 20px 16px;
-    background: var(--ink);
-    border-radius: 0 0 22px 22px;
-    transform: skewX(-8deg);
-  }
-  .brand-icon { height: 52px; transform: skewX(8deg); }
-  .brand-icon:hover { transform: skewX(8deg) rotate(90deg); }
-}
 @media (max-width: 991.98px) {
   .navbar-collapse { padding: 14px 0; }
   .navbar-nav { align-items: stretch; text-align: center; }
